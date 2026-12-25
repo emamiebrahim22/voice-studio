@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3.0
+
+- Added short, long and custom Persian narration with local reference audio.
+- Added timestamped WAV output and documented the short Windows trial.
+
 ## v0.2.0
 
 - Added direct FP32 loading, index checks and shared weight verification.
