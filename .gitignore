@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/README.md
+!/CONTEXT.md
+!/ROADMAP.md
+!/CHANGELOG.md
+!/check_setup.py
